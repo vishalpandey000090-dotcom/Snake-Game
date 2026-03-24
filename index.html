@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Premium Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SNAKE <span>GAME</span></h1>
+            <div class="score-board">
+                <div class="score-msg">Score: <span id="score">0</span></div>
+                <div class="score-msg">Best: <span id="high-score">0</span></div>
+            </div>
+        </header>
+
+        <main>
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div id="overlay" class="overlay hidden">
+                    <div class="overlay-content">
+                        <h2>GAME OVER</h2>
+                        <p>Score: <span id="final-score">0</span></p>
+                        <button id="restart-btn">PLAY AGAIN</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="controls-info">
+                <p>Use <b>Arrow Keys</b> or <b>WASD</b> to move</p>
+                <div class="mobile-controls">
+                    <button class="control-btn" id="up-btn">↑</button>
+                    <div class="middle-controls">
+                        <button class="control-btn" id="left-btn">←</button>
+                        <button class="control-btn" id="down-btn">↓</button>
+                        <button class="control-btn" id="right-btn">→</button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
